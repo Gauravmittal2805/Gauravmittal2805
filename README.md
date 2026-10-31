@@ -18,8 +18,8 @@
 ### 🌍 About Me  
 - 💻 Full Stack Developer | Java + DSA Specialist  
 - 🧠 Love Algorithms, System Design, Backend Architecture  
-- 🔥 Daily LeetCode coder (485+ solved)  
-- 🎓 3rd Year CSE – GLA University  
+- 🔥 Daily LeetCode coder (650+ solved)  
+- 🎓 4th Year CSE – GLA University  
 - 📧 Email: **gauravmittal939@gmail.com**  
 - 🔗 LinkedIn: **https://www.linkedin.com/in/gaurav-mittal-1407a22b9/**  
 
@@ -42,7 +42,7 @@
 - 📊 **Percentile:** 82.99%
 
 ### 🟪 Badges  
-- 100 Days Badge 2025  
+- 200 Days Badge 2025  
 - Daily Consistency Badges  
 
 </div>
@@ -102,10 +102,10 @@
 
 ## 🔹 Featured Projects  
 <div style="border: 2px solid #b75fff; padding: 15px; border-radius: 10px; background: rgba(183,95,255,0.06);">
-🔸 AI Chatbot Booking System  
-🔸 Smart Ring (IoT + Sensors)  
-🔸 Automated Grading AI  
-🔸 Full Stack MERN Apps  
+🔸 CodePrep: Full Stack Interview Preparation Platform 
+🔸 Sharecare:Multi Resource Donation PLatform 
+🔸NexusFlow: Real Time Telemetry and Rule Based Alert System
+ 
 </div>
 
 ---
